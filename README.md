@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hello, I'm SBChambers649 🌱
 
-<!--
-**SBChambers649/SBChambers649** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · C
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Ship small, ship often. Writing from Boulder, US.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Native Lithuanian, learning Hindi
+
+## Who am I
+
+- 🗣️ Native German, learning Hungarian
+- 🌱 Learning Serbian and Russian
+
+## Tech I use
+
+- Elixir
+- Lua
+- Dart
+- Perl
+- Swift
